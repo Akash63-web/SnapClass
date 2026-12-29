@@ -67,9 +67,17 @@ def style_base_layout():
                 color: #000000 !important;
             }
                 
-            h3, h4, p {
+            h3, h4 {
                 font-family: 'Outfit', sans-serif;
                 color: #000000 !important;
+            }
+
+            p {
+                font-family: 'Outfit', sans-serif;
+            }
+
+            button p {
+                color: white !important;
             }
 
             button{
