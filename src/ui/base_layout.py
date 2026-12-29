@@ -1,7 +1,6 @@
 import streamlit as st
 
 
-
 def style_background_home():
 
     st.markdown("""
@@ -37,18 +36,13 @@ def style_background_dashboard():
             ,unsafe_allow_html=True)
     
 
-    
-
 def style_base_layout():
-# asdasd
     st.markdown("""
         <style>
         @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
 
-                
          /* Hide Top Bar of streamlit */
-                  
             #MainMenu, footer, header {
                 visibility: hidden;
             }
@@ -60,22 +54,23 @@ def style_base_layout():
             h1 {
                 font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 3.5rem !important;
-                line-height:1.1 1important;
+                line-height:1.1 !important;
                 margin-bottom:0rem !important;
+                color: #000000 !important;
             }
-                
 
             h2 {
                 font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 2rem !important;
                 line-height:0.9 !important;
                 margin-bottom:0rem !important;
+                color: #000000 !important;
             }
                 
             h3, h4, p {
-                font-family: 'Outfit', sans-serif;    
+                font-family: 'Outfit', sans-serif;
+                color: #000000 !important;
             }
-                
 
             button{
                 border-radius: 1.5rem !important;
